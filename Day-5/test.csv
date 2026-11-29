@@ -1,0 +1,7 @@
+question,must_include
+Do you deliver outside the city?,city|only
+Can I pay via UPI?,UPI
+How much advance notice is needed for a photo cake?,48
+I have a nut allergy. Is that safe?,nut
+How long can I store a cake?,3
+Do you sell pizza?,check|not sure
